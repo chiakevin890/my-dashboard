@@ -26,7 +26,7 @@ jobs:
           pip install yfinance feedparser requests
 
       - name: Run update script
-        run: python update_data.py
+        run: python update_data.py.txt
 
       - name: Commit and push if changed
         run: |
